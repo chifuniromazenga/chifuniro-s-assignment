@@ -1,5 +1,5 @@
 
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 void main() {
   runApp(const MyApp());
@@ -208,14 +208,14 @@ class PropertySection extends StatelessWidget {
                         crossAxisAlignment: CrossAxisAlignment.start,
                         children: [
                           Text(
-                            'Solara Modern Villa',
+                            'sigelege villa',
                             style: TextStyle(fontWeight: FontWeight.bold),
                           ),
                           Text(
                             'Downtown District',
                             style: TextStyle(fontSize: 11),
                           ),
-                          Text('\$2,400'),
+                          Text('Mk2,400,000'),
                         ],
                       ),
                     ),
@@ -245,14 +245,14 @@ class PropertySection extends StatelessWidget {
                         crossAxisAlignment: CrossAxisAlignment.start,
                         children: [
                           Text(
-                            'Olive Grove Villa',
+                            'Le home villa',
                             style: TextStyle(fontWeight: FontWeight.bold),
                           ),
                           Text(
                             'Beverly Hills',
                             style: TextStyle(fontSize: 11),
                           ),
-                          Text('\$3,800'),
+                          Text('Mk3,800,000'),
                         ],
                       ),
                     ),
